@@ -1,0 +1,30 @@
+[
+  {
+    "candidate_count": 10,
+    "feature_construction_ms": 0.42,
+    "batch_prediction_ms": 52.44,
+    "ranking_ms": 0.11,
+    "total_recommendation_ms": 52.97
+  },
+  {
+    "candidate_count": 100,
+    "feature_construction_ms": 0.37,
+    "batch_prediction_ms": 47.73,
+    "ranking_ms": 0.25,
+    "total_recommendation_ms": 48.35
+  },
+  {
+    "candidate_count": 500,
+    "feature_construction_ms": 0.72,
+    "batch_prediction_ms": 70.79,
+    "ranking_ms": 0.91,
+    "total_recommendation_ms": 72.43
+  },
+  {
+    "candidate_count": 1000,
+    "feature_construction_ms": 1.14,
+    "batch_prediction_ms": 50.57,
+    "ranking_ms": 1.74,
+    "total_recommendation_ms": 53.46
+  }
+]
