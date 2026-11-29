@@ -1,0 +1,359 @@
+{
+  "target": "cpu",
+  "selected_model": "ExtraTrees",
+  "selection_criterion": "5-fold StratifiedKFold CV Macro F1",
+  "feature_names": [
+    "F1_Jobs_1Min",
+    "F2_Jobs_5Min",
+    "F3_Jobs_15Min",
+    "F4_Mem_GB",
+    "F5_Disk_GB",
+    "F6_Num_CPU",
+    "F7_CPU_Speed",
+    "F8_Avg_Receive_Kbps",
+    "F9_Avg_Transmit_Kbps"
+  ],
+  "raw_training_samples": 25697,
+  "training_samples": 24519,
+  "duplicates_removed": 1028,
+  "test_overlap_removed": 150,
+  "test_samples": 2450,
+  "classes": [
+    "High",
+    "Low",
+    "Medium",
+    "Very Low"
+  ],
+  "metrics": {
+    "algorithm": "ExtraTrees",
+    "cv_f1_macro": 0.6755967889533281,
+    "accuracy": 0.9653061224489796,
+    "precision_macro": 0.7921091803731595,
+    "recall_macro": 0.709663706112918,
+    "f1_macro": 0.7471119587774456,
+    "f1_weighted": 0.963918712000707,
+    "confusion_matrix": [
+      [
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        99,
+        1,
+        50
+      ],
+      [
+        0,
+        6,
+        3,
+        0
+      ],
+      [
+        0,
+        24,
+        3,
+        2257
+      ]
+    ],
+    "classes": [
+      "High",
+      "Low",
+      "Medium",
+      "Very Low"
+    ]
+  },
+  "all_candidate_metrics": {
+    "RandomForest": {
+      "algorithm": "RandomForest",
+      "cv_f1_macro": 0.6718217912430033,
+      "accuracy": 0.9661224489795919,
+      "precision_macro": 0.8663913245311513,
+      "recall_macro": 0.7605476329469324,
+      "f1_macro": 0.8080141989252323,
+      "f1_weighted": 0.9644648584902821,
+      "confusion_matrix": [
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          96,
+          1,
+          53
+        ],
+        [
+          0,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          23,
+          1,
+          2260
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "ExtraTrees": {
+      "algorithm": "ExtraTrees",
+      "cv_f1_macro": 0.6755967889533281,
+      "accuracy": 0.9653061224489796,
+      "precision_macro": 0.7921091803731595,
+      "recall_macro": 0.709663706112918,
+      "f1_macro": 0.7471119587774456,
+      "f1_weighted": 0.963918712000707,
+      "confusion_matrix": [
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          99,
+          1,
+          50
+        ],
+        [
+          0,
+          6,
+          3,
+          0
+        ],
+        [
+          0,
+          24,
+          3,
+          2257
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "GradientBoosting": {
+      "algorithm": "GradientBoosting",
+      "cv_f1_macro": 0.5703738369788953,
+      "accuracy": 0.9624489795918367,
+      "precision_macro": 0.7811687736697273,
+      "recall_macro": 0.5523128457454202,
+      "f1_macro": 0.5848916922033336,
+      "f1_weighted": 0.9602739797927227,
+      "confusion_matrix": [
+        [
+          1,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          95,
+          1,
+          54
+        ],
+        [
+          0,
+          5,
+          4,
+          0
+        ],
+        [
+          0,
+          26,
+          0,
+          2258
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "DecisionTree": {
+      "algorithm": "DecisionTree",
+      "cv_f1_macro": 0.6285259861379553,
+      "accuracy": 0.946530612244898,
+      "precision_macro": 0.731009332649644,
+      "recall_macro": 0.650337336335585,
+      "f1_macro": 0.6844129392635382,
+      "f1_weighted": 0.946427536007824,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          87,
+          2,
+          61
+        ],
+        [
+          0,
+          5,
+          3,
+          1
+        ],
+        [
+          0,
+          59,
+          1,
+          2224
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "KNN": {
+      "algorithm": "KNN",
+      "cv_f1_macro": 0.6252627348338837,
+      "accuracy": 0.9612244897959183,
+      "precision_macro": 0.9187070664788187,
+      "recall_macro": 0.6777863953520696,
+      "f1_macro": 0.7347567296659926,
+      "f1_weighted": 0.9596353021971361,
+      "confusion_matrix": [
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          97,
+          0,
+          53
+        ],
+        [
+          0,
+          7,
+          2,
+          0
+        ],
+        [
+          0,
+          34,
+          0,
+          2250
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "LogisticRegression": {
+      "algorithm": "LogisticRegression",
+      "cv_f1_macro": 0.6205368407257913,
+      "accuracy": 0.9485714285714286,
+      "precision_macro": 0.645219728144158,
+      "recall_macro": 0.5351782586940206,
+      "f1_macro": 0.5805164055371197,
+      "f1_weighted": 0.9428716833378722,
+      "confusion_matrix": [
+        [
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          66,
+          0,
+          84
+        ],
+        [
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          31,
+          0,
+          2253
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    },
+    "NaiveBayes": {
+      "algorithm": "NaiveBayes",
+      "cv_f1_macro": 0.2959904364308205,
+      "accuracy": 0.5604081632653061,
+      "precision_macro": 0.2872173156697444,
+      "recall_macro": 0.5492214994579268,
+      "f1_macro": 0.2426997666239964,
+      "f1_weighted": 0.6717727076258232,
+      "confusion_matrix": [
+        [
+          6,
+          1,
+          0,
+          0
+        ],
+        [
+          30,
+          119,
+          1,
+          0
+        ],
+        [
+          4,
+          5,
+          0,
+          0
+        ],
+        [
+          172,
+          862,
+          2,
+          1248
+        ]
+      ],
+      "classes": [
+        "High",
+        "Low",
+        "Medium",
+        "Very Low"
+      ]
+    }
+  },
+  "training_timestamp": "2026-11-27T18:59:24.215715+00:00",
+  "sklearn_version": "1.9.1"
+}
