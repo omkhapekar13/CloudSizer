@@ -1,0 +1,56 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-app);
+}
+
+.app-main {
+  flex: 1;
+  padding: 24px 0;
+}
+
+.app-footer {
+  margin-top: auto;
+  padding: 18px 0;
+  border-top: 1px solid var(--border-default);
+  background: var(--bg-surface);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footer-title {
+  color: var(--text-primary);
+  font-size: var(--font-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.footer-desc,
+.footer-meta {
+  color: var(--text-muted);
+  font-size: var(--font-xs);
+}
+
+.footer-meta code {
+  color: var(--primary-default);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+@media (max-width: 640px) {
+  .app-main {
+    padding: 16px 0;
+  }
+}

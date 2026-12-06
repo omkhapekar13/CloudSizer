@@ -1,0 +1,76 @@
+/* Product tokens aligned to the supplied light analytics design system. */
+:root {
+  --bg-app: #f5f5f5;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #fafafa;
+  --bg-surface-muted: #f0f0f0;
+  --bg-surface-elevated: #ffffff;
+
+  --text-primary: rgba(0, 0, 0, 0.88);
+  --text-secondary: rgba(0, 0, 0, 0.65);
+  --text-muted: rgba(0, 0, 0, 0.45);
+  --text-subtle: rgba(0, 0, 0, 0.25);
+  --text-inverse: #ffffff;
+
+  --border-subtle: #f0f0f0;
+  --border-default: #e8e8e8;
+  --border-hover: #d9d9d9;
+  --border-focus: #2b59c3;
+
+  --primary-default: #2b59c3;
+  --primary-hover: #1e4a9c;
+  --primary-active: #1a3d85;
+  --primary-subtle: rgba(43, 89, 195, 0.06);
+  --primary-tint: rgba(43, 89, 195, 0.1);
+  --primary-border: rgba(43, 89, 195, 0.24);
+  --primary-contrast: #ffffff;
+
+  --status-safe-text: #10b981;
+  --status-safe-bg: rgba(16, 185, 129, 0.08);
+  --status-safe-border: rgba(16, 185, 129, 0.25);
+  --status-warn-text: #ad6800;
+  --status-warn-bg: #fffbe6;
+  --status-warn-border: #faad14;
+  --status-danger-text: #ff4d4f;
+  --status-danger-bg: #fff2f0;
+  --status-danger-border: #ffccc7;
+
+  --font-display: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-xs: 0.75rem;
+  --font-sm: 0.8125rem;
+  --font-base: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.875rem;
+  --font-2xl: 2.375rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  --shadow-sm: none;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --shadow-elevated: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-modal: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --focus-ring: 0 0 0 3px rgba(43, 89, 195, 0.22);
+}
